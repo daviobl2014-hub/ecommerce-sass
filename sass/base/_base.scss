@@ -1,4 +1,4 @@
-@use '../abstracts/auxiliares' as *;
+@use 'variaveis' as *;
 
 * {
   margin: 0;
@@ -8,6 +8,8 @@
 
 html {
   font-size: 62.5%;
+  background-color: $cor-preto-bg;
+  color: $cor-branco;
 
   @include respond(big) {
     font-size: 56.75%;

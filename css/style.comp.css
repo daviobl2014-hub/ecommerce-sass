@@ -365,6 +365,23 @@ img {
   }
 }
 
+.aviso-projeto {
+  background-color: #ffd34d;
+  color: #000;
+  text-align: center;
+  font-size: 1.4rem;
+  line-height: 1.4;
+  padding: 1rem 1.6rem;
+}
+.aviso-projeto strong {
+  font-weight: 700;
+}
+@media (max-width: 59.375em) {
+  .aviso-projeto {
+    font-size: 1.2rem;
+  }
+}
+
 .cabecalho {
   position: sticky;
   top: 0;
